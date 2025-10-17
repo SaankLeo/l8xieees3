@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Any CTF Challenge: Sovereign Platform</title>
+    <!-- Custom CSS applied for the W UI -->
+    <style>
+        /* Import Inter font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        
+        /* Global Reset and Body Styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 2rem;
+            min-height: 100vh;
+            background-color: #0d0d0d; /* Very dark background */
+            color: #e5e7eb; /* Light gray text */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Container for content width */
+        .container {
+            width: 100%;
+            max-width: 50rem; /* Equivalent to max-w-2xl or slightly larger */
+            padding: 2rem;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem; /* space-y-8 */
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .main-title {
+            font-size: 3.5rem; /* 5xl */
+            font-weight: 800; /* extrabold */
+            color: #ffffff;
+            letter-spacing: -0.025em; /* tracking-tight */
+            line-height: 1;
+        }
+        .title-accent {
+            color: #ef4444; /* red-500 */
+        }
+        header p {
+            color: #9ca3af; /* gray-400 */
+            margin-top: 0.5rem;
+            font-size: 1.125rem; /* lg */
+        }
+
+        /* Challenge Box (Main content area) */
+        .challenge-box {
+            background-color: #1a1a1a;
+            border-left: 4px solid #ef4444; /* red-500 border */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.5);
+            padding: 1.5rem;
+            border-radius: 0.5rem; /* rounded-lg */
+        }
+        .challenge-box h2 {
+            font-size: 1.875rem; /* 3xl */
+            font-weight: bold;
+            color: #f87171; /* red-400 */
+            margin-bottom: 1rem;
+        }
+
+        /* Category Tag */
+        .category-tag {
+            display: inline-block;
+            background-color: #7f1d1d; /* red-900 */
+            color: #fecaca; /* red-200 */
+            font-size: 0.75rem; /* xs */
+            font-weight: 600; /* semibold */
+            padding: 0.25rem 0.5rem;
+            border-radius: 9999px; /* full rounded */
+            margin-bottom: 1rem;
+        }
+
+        /* Mission Brief Text */
+        .mission-text {
+            color: #d1d5db; /* gray-300 */
+            margin-bottom: 1.5rem;
+            line-height: 1.625; /* leading-relaxed */
+        }
+        .mission-text .font-bold {
+            font-weight: 700;
+        }
+        
+        .intel-report {
+            font-family: monospace; 
+            background-color: #2b2b2b; /* Subtle dark background */
+            padding: 1rem; 
+            border-radius: 4px; 
+            margin-top: 1rem; 
+            color: #b4d8d4; /* Subtle text color */
+            white-space: pre-wrap; /* Preserve formatting */
+            border: 1px dashed #4b5563;
+            line-height: 1.4;
+        }
+        .intel-report .critical-data {
+            color: #facc15; /* Yellow text for the critical word */
+            font-weight: bold;
+        }
+
+
+        /* Flag Format */
+        .flag-format-container {
+            color: #9ca3af; /* gray-400 */
+            font-size: 0.875rem; /* sm */
+            margin-top: 1.5rem;
+        }
+        .flag-format-value {
+            font-family: monospace;
+            color: #facc15; /* yellow-400 */
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: #6b7280; /* gray-500 */
+            font-size: 0.875rem; /* sm */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 class="main-title">
+                MISSION <span class="title-accent"></span>
+            </h1>
+            <p>Challenge 2: Infiltrating the Sovereign Platform</p>
+        </header>
+
+        <main class="challenge-box">
+            <h2>OSINT Target: Access Key Anomaly</h2>
+            <span class="category-tag">Category: OSINT / Historical Reconnaissance</span>
+
+            <p class="mission-text">
+                <span class="font-bold">MISSION OBJECTIVE: RETRIEVE LEGACY AUTHENTICATION</span>
+            </p>
+            
+            <p class="mission-text">
+                Our target is a highly strategic, controversial sovereign entity operating from an abandoned WWII coastal defense structure. Their public identity is a sophisticated cover. We have intercepted a critical log file suggesting the entire legacy network is secured by a single, archaic **codename**.
+            </p>
+            
+            <div class="intel-report">
+                TIMESTAMP: 19:47:33 ZULU
+                
+                A critical fragment of a Supreme Court filing from 1968 confirms the platform's extraordinary status regarding jurisdictional sovereignty. The document stresses that the public designation is a façade. Authentication requires the <span class="critical-data">original military designation</span>—the compound, all-caps codename assigned before its abandonment. 
+                
+                Use the current public identity as your starting point for reconnaissance.
+            </div>
+
+            <p class="mission-text">
+                Your task is to utilize open-source intelligence to identify the single, unhyphenated, all-caps **codename** that precedes its current sovereign status. This is the flag.
+            </p>
+
+            <p class="flag-format-container">
+                Flag Format: <span class="flag-format-value">l8xieee{ORIGINAL_CODENAME_ALL_CAPS}</span>
+            </p>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Simple CTF Environment</p>
+        </footer>
+    </div>
+</body>
+</html>
